@@ -1,0 +1,8 @@
+id,image_filename,label,subcategory,elegance_score,coverage_level,recommended_occasions,notes
+1,shirt1.jpg,top,shirt,8,covered,office|interview|dinner,white structured shirt
+2,blazer1.jpg,outerwear,blazer,9,covered,office|interview|dinner,black blazer
+3,bra1.jpg,top,bra,1,revealing,party|photoshoot,lingerie style top
+4,bodysuit1.jpg,top,bodysuit,3,moderate,party|first_date,fitted bodysuit
+5,jeans1.jpg,bottom,jeans,5,covered,university|casual|travel,blue jeans
+6,skirt1.jpg,bottom,skirt,6,moderate,first_date|dinner,short black skirt
+7,dress1.jpg,full,dress,8,moderate,dinner|party|first_date,black elegant dress

@@ -1,0 +1,24 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# FastAPI uploads / generated files
+uploads/
+annotated/
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+
+# Environment / logs
+.env
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
